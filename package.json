@@ -1,0 +1,21 @@
+{
+  "name": "next-pack-standalone",
+  "version": "1.0.0",
+  "description": "Automatiza el empaquetado (ZIP) de la build standalone de Next.js",
+  "main": "bin/pack.js",
+  "bin": {
+    "next-pack": "./bin/pack.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nextjs",
+    "standalone",
+    "deploy",
+    "zip",
+    "build"
+  ],
+  "author": "",
+  "license": "ISC"
+}
